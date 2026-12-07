@@ -26,6 +26,6 @@ npm run validate
 
 ## Deployment (GitHub Pages)
 
-Pushing to the `main` branch triggers `.github/workflows/deploy-pages.yml`, which runs `npm run validate` and publishes the static site automatically to GitHub Pages.
+This site deploys directly from the `main` branch (no GitHub Actions workflow required; `.nojekyll` is included so static files are served as-is).
 
-In your GitHub repository, set **Settings → Pages → Source** to **GitHub Actions**.
+In your GitHub repository, set **Settings → Pages → Source** to **Deploy from a branch**, select **`main`** and **`/ (root)`**, then click **Save**.
