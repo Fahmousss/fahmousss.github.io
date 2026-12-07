@@ -1,0 +1,14 @@
+{
+  "name": "adzka-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Classic early-2000s Apple Aqua static portfolio backed by centralized data/portfolio.json and a zero-dependency Node.js dev server.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "validate": "node -e \"JSON.parse(require('fs').readFileSync('data/portfolio.json','utf8')); console.log('data/portfolio.json: VALID');\" && node --check js/main.js && node --check server.js && echo 'All JS & JSON valid!'"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

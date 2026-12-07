@@ -1,0 +1,394 @@
+{
+  "profile": {
+    "name": "Adzka",
+    "fullName": "Adzka Fahmi Aulia H., S.Kom.",
+    "role": "Full-Stack Software Engineer",
+    "experienceYears": "3+ Years",
+    "heroQuote": "I engineer reliable full-stack software systems.",
+    "heroPortrait": {
+      "src": "images/me.jpeg",
+      "alt": "Portrait of Adzka",
+      "width": 340,
+      "height": 313
+    },
+    "aboutPortrait": {
+      "src": "images/about-portrait.png",
+      "alt": "Portrait of Adzka with laptop in 2002 studio style",
+      "width": 228,
+      "height": 260
+    },
+    "cv": {
+      "href": "cv-adzka.pdf",
+      "badge": "images/badge-cv.png",
+      "alt": "Download CV"
+    },
+    "copyrightHolder": "Adzka"
+  },
+  "contact": {
+    "email": "adzka.alhakim@gmail.com",
+    "github": "https://github.com/fahmousss",
+    "linkedin": "https://linkedin.com/in/adzkafahmi",
+    "heading": "Looking to reach Adzka?",
+    "description": "Full-Stack Software Engineer — reach out to discuss backend systems, web applications, or engineering collaborations:"
+  },
+  "latestUpdates": [
+    {
+      "text": "Full-Stack Software Engineer building real-time systems, APIs, and applications — ",
+      "linkText": "Get in touch for collaborations.",
+      "href": "contact.html"
+    },
+    {
+      "text": "Currently engineering industrial application at ",
+      "linkText": "PT Electrindo Inti Dinamika.",
+      "href": "about.html#current-role"
+    },
+    {
+      "text": "Clean Architecture stack across .NET, C#, Laravel, React, MQTT & TimescaleDB — ",
+      "linkText": "Explore Technical Stack.",
+      "href": "skills.html#icon-gallery"
+    }
+  ],
+  "workExperience": {
+    "current": {
+      "company": "PT Electrindo Inti Dinamika",
+      "role": "Full-Stack Software Engineer",
+      "logo": "images/logo-eid.png",
+      "logoAlt": "PT Electrindo Inti Dinamika logo",
+      "summary": "building real-time industrial monitoring dashboards, backend APIs, and reliable time-series data pipelines.",
+      "productionStack": ".NET, C#, PHP/Laravel, React, MQTT, WebSocket, MySQL, PostgreSQL, TimescaleDB, and Docker."
+    },
+    "clients": [
+      {
+        "name": "Astemo",
+        "fullName": "Astemo — Mobility Beyond",
+        "logo": "images/logo-astemo.png",
+        "alt": "Astemo — Mobility Beyond logo",
+        "width": 130,
+        "height": 52
+      },
+      {
+        "name": "AICC",
+        "fullName": "AICC (PT Asian Isuzu Casting Center)",
+        "logo": "images/logo-aicc.png",
+        "alt": "AICC — PT Asian Isuzu Casting Center logo",
+        "width": 130,
+        "height": 51
+      },
+      {
+        "name": "ADVICS",
+        "fullName": "ADVICS",
+        "logo": "images/logo-advics.png",
+        "alt": "ADVICS logo",
+        "width": 140,
+        "height": 37
+      }
+    ]
+  },
+  "education": {
+    "school": "Universitas Sriwijaya",
+    "degree": "Bachelor of Computer Science (S.Kom.)",
+    "classYear": "Class of 2026",
+    "emblem": "images/image.png",
+    "emblemAlt": "Universitas Sriwijaya emblem",
+    "photo": {
+      "src": "images/edu-grad-main.jpg",
+      "alt": "Adzka Fahmi Aulia H., S.Kom. graduation ceremony with Cum Laude sash",
+      "caption": "Graduation — Universitas Sriwijaya",
+      "lightboxTitle": "Graduation Ceremony — Universitas Sriwijaya"
+    }
+  },
+  "about": {
+    "title": "About Adzka",
+    "subtitle": "Full-stack software engineer focused on Clean Architecture, scalable backends, and reliable web applications.",
+    "spotlightBrand": "ADZKA",
+    "spotlightTagline": "FULL-STACK SOFTWARE ENGINEER",
+    "spotlightPoints": [
+      "Clean Architecture & Backend Systems",
+      "Real-Time & Time-Series Data",
+      "Modern Industrial Interfaces & Docker Delivery"
+    ],
+    "sidebarBackground": "Full-stack APIs, real-time systems, databases, and applications",
+    "sidebarApproach": "Clean Architecture first, maintainable code throughout.",
+    "cards": [
+      {
+        "id": "background",
+        "title": "Background",
+        "desc": "3+ years engineering full-stack web apps, APIs, and industrial systems.",
+        "icon": "images/iso-about-background.png",
+        "alt": "Stacked archive books isometric illustration"
+      },
+      {
+        "id": "approach",
+        "title": "Approach",
+        "desc": "Clean Architecture, solid data modeling, and clear boundaries.",
+        "icon": "images/iso-about-approach.png",
+        "alt": "Blueprint grid and ruler isometric illustration"
+      },
+      {
+        "id": "experience",
+        "title": "Experience",
+        "desc": "Enterprise dashboards, real-time monitoring, and production APIs.",
+        "icon": "images/iso-about-experience.png",
+        "alt": "Cascading app windows isometric illustration"
+      },
+      {
+        "id": "questions",
+        "title": "Working Style",
+        "desc": "Structured milestones, testable code, and clean handoffs.",
+        "icon": "images/iso-about-style.png",
+        "alt": "Milestone calendar isometric illustration"
+      },
+      {
+        "id": "collaboration",
+        "title": "Collaboration",
+        "desc": "Partnering with engineering teams, operations, and stakeholders.",
+        "icon": "images/iso-about-collab.png",
+        "alt": "Connected workspace nodes isometric illustration"
+      },
+      {
+        "id": "focus",
+        "title": "Current Focus",
+        "desc": ".NET, C#, Laravel, React, MQTT, WebSocket, and TimescaleDB.",
+        "icon": "images/iso-about-focus.png",
+        "alt": "Focus prism pedestal isometric illustration"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "name": "Notes OS",
+      "icon": "images/iso-notes-os.png",
+      "alt": "Notes OS isometric notepad illustration",
+      "homeDesc": "Keyboard-first personal workspace for plain-text outlines, instant local search, and Clean Architecture storage boundaries.",
+      "highlightDesc": "Keyboard-first daily notes workspace featuring instant plain-text outlines, fast local search, and Clean Architecture boundaries.",
+      "paragraphs": [
+        [
+          {
+            "text": "Notes OS is a keyboard-first personal workspace designed for engineers who prefer fast plain-text outlines over cluttered cloud editors. Every view opens instantly with predictable shortcuts, clear document hierarchy, and distraction-free reading widths tuned for long technical specifications and daily engineering logs."
+          }
+        ],
+        [
+          {
+            "text": "Under the hood, the workspace separates presentation from storage using Clean Architecture boundaries so local files, search indexes, and export pipelines can evolve independently. Browse the implementation notes on "
+          },
+          { "linkText": "GitHub", "href": "{{contact.github}}" },
+          { "text": " or inspect the core stack on the " },
+          { "linkText": "Skills", "href": "skills.html" },
+          { "text": " page." }
+        ]
+      ]
+    },
+    {
+      "id": "project-2",
+      "name": "Gridfolio",
+      "icon": "images/iso-gridfolio.png",
+      "alt": "Gridfolio isometric modular cubes illustration",
+      "homeDesc": "Modular static editorial portfolio kit built with semantic HTML5 and CSS Grid, inspired by early-2000s clarity with zero framework bloat.",
+      "highlightDesc": "Modular static editorial kit built with semantic HTML5 and CSS Grid, delivering crisp hierarchy with zero framework overhead.",
+      "paragraphs": [
+        [
+          {
+            "text": "Gridfolio is a modular static portfolio and documentation kit inspired by classic early-2000s editorial web publishing. Built strictly with semantic HTML5 and modern CSS Grid, it proves that crisp hierarchy, structured sidebars, and generous white space remain fast and readable without heavy JavaScript bundles or third-party frameworks."
+          }
+        ],
+        [
+          {
+            "text": "Every page shares a disciplined token palette, reusable navigation patterns, and responsive fallbacks that degrade gracefully from classic desktop containers down to mobile screens. Read more about the principles behind this layout in "
+          },
+          { "linkText": "my approach", "href": "about.html#approach" },
+          { "text": ", or explore the " },
+          { "linkText": "Profile Overview", "href": "about.html#overview" },
+          { "text": "." }
+        ]
+      ]
+    },
+    {
+      "id": "project-3",
+      "name": "Typecast",
+      "icon": "images/iso-typecast.png",
+      "alt": "Typecast isometric layout lens illustration",
+      "homeDesc": "Interactive reading layout sandbox built with React and CSS tokens to evaluate line measure, hierarchy, and contrast across operational UIs.",
+      "highlightDesc": "Interactive reading layout sandbox for tuning line measure, contrast, and spacing across technical portals and dashboards.",
+      "paragraphs": [
+        [
+          {
+            "text": "Typecast is an interactive reading layout sandbox built to evaluate line measure, type scale, vertical rhythm, and contrast before shipping production documentation portals and internal dashboards. Teams can compare dense operational tables beside long-form technical guides to catch readability issues early in the design cycle."
+          }
+        ],
+        [
+          {
+            "text": "The interface pairs lightweight React views with strict CSS custom properties so spacing, border weight, and contrast ratios stay consistent across themes and screen densities. See the frontend and architecture tools used across these builds under "
+          },
+          { "linkText": "Technical Stack", "href": "skills.html#icon-gallery" },
+          { "text": "." }
+        ]
+      ]
+    },
+    {
+      "id": "project-4",
+      "name": "Taskline",
+      "icon": "images/iso-taskline.png",
+      "alt": "Taskline isometric sprint board illustration",
+      "homeDesc": "Focused sprint and industrial operations tracker pairing real-time WebSocket and MQTT updates with PostgreSQL, TimescaleDB, and Docker.",
+      "highlightDesc": "Focused sprint and operations tracker combining real-time WebSocket updates, time-series data, and Docker-ready deployments.",
+      "paragraphs": [
+        [
+          {
+            "text": "Taskline is a focused sprint and operations tracker created for small engineering teams shipping weekly releases and industrial monitoring workflows. Instead of endless nested boards, it keeps active milestones, live status streams, and release checklists visible in one calm, scannable screen."
+          }
+        ],
+        [
+          {
+            "text": "Designed for reliability in real-time environments, the backend architecture pairs structured APIs with PostgreSQL, TimescaleDB, and WebSocket/MQTT updates packaged cleanly with Docker for repeatable deployments. If your team needs a similar internal tool or web system, reach out via "
+          },
+          { "linkText": "Contact", "href": "contact.html" },
+          { "text": "." }
+        ]
+      ]
+    }
+  ],
+  "skills": {
+    "titlePrefix": ".skills:",
+    "titleSuffix": "Structure to Reliable Code",
+    "lead": "Full-stack engineering grounded in Clean Architecture and reliable data.",
+    "desc": "From .NET, C#, Laravel, and real-time protocols to React interfaces and Docker deployments.",
+    "sidebarFocus": "Backend services, real-time systems, relational & time-series data, and clean web interfaces.",
+    "calloutText": "Applied directly across recent builds. ",
+    "calloutLinkText": "View projects",
+    "calloutLinkHref": "projects.html",
+    "workflow": [
+      {
+        "label": "01. Structure",
+        "icon": "images/iso-step-structure.png",
+        "alt": "Step 1 wireframe cube isometric illustration"
+      },
+      {
+        "label": "02. Build",
+        "icon": "images/iso-step-build.png",
+        "alt": "Step 2 modular build blocks isometric illustration"
+      },
+      {
+        "label": "03. Refine",
+        "icon": "images/iso-step-refine.png",
+        "alt": "Step 3 refined browser window isometric illustration"
+      }
+    ],
+    "categories": [
+      { "id": "all", "label": "All" },
+      { "id": "frontend", "label": "Frontend" },
+      { "id": "backend", "label": "Backend" },
+      { "id": "data", "label": "Data & Ops" }
+    ],
+    "items": [
+      {
+        "name": "HTML5",
+        "category": "frontend",
+        "icon": "images/iso-tool-html5.png",
+        "alt": "HTML5 isometric icon"
+      },
+      {
+        "name": "CSS3",
+        "category": "frontend",
+        "icon": "images/iso-tool-css3.png",
+        "alt": "CSS3 isometric icon"
+      },
+      {
+        "name": "JavaScript",
+        "category": "frontend",
+        "icon": "images/iso-tool-js.png",
+        "alt": "JavaScript isometric icon"
+      },
+      {
+        "name": "React",
+        "category": "frontend",
+        "icon": "images/iso-tool-react.png",
+        "alt": "React isometric icon"
+      },
+      {
+        "name": "UI Layout",
+        "category": "frontend",
+        "icon": "images/iso-tool-ui.png",
+        "alt": "UI Layout isometric icon"
+      },
+      {
+        "name": "Clean Architecture",
+        "category": "backend",
+        "icon": "images/iso-tool-clean-arch.png",
+        "alt": "Clean Architecture isometric icon"
+      },
+      {
+        "name": ".NET",
+        "category": "backend",
+        "icon": "images/iso-tool-dotnet.png",
+        "alt": ".NET isometric icon"
+      },
+      {
+        "name": "C#",
+        "category": "backend",
+        "icon": "images/iso-tool-csharp.png",
+        "alt": "C# isometric icon"
+      },
+      {
+        "name": "PHP",
+        "category": "backend",
+        "icon": "images/iso-tool-php.png",
+        "alt": "PHP isometric icon"
+      },
+      {
+        "name": "Laravel",
+        "category": "backend",
+        "icon": "images/iso-tool-laravel.png",
+        "alt": "Laravel isometric icon"
+      },
+      {
+        "name": "MQTT",
+        "category": "backend",
+        "icon": "images/iso-tool-mqtt.png",
+        "alt": "MQTT isometric icon"
+      },
+      {
+        "name": "WebSocket",
+        "category": "backend",
+        "icon": "images/iso-tool-websocket.png",
+        "alt": "WebSocket isometric icon"
+      },
+      {
+        "name": "MySQL",
+        "category": "data",
+        "icon": "images/iso-tool-mysql.png",
+        "alt": "MySQL isometric icon"
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "data",
+        "icon": "images/iso-tool-postgresql.png",
+        "alt": "PostgreSQL isometric icon"
+      },
+      {
+        "name": "TimescaleDB",
+        "category": "data",
+        "icon": "images/iso-tool-timescaledb.png",
+        "alt": "TimescaleDB isometric icon"
+      },
+      {
+        "name": "Docker",
+        "category": "data",
+        "icon": "images/iso-tool-docker.png",
+        "alt": "Docker isometric icon"
+      },
+      {
+        "name": "Git & CLI",
+        "category": "data",
+        "icon": "images/iso-tool-git.png",
+        "alt": "Git isometric icon"
+      },
+      {
+        "name": "Web QA",
+        "category": "data",
+        "icon": "images/iso-tool-qa.png",
+        "alt": "Web QA isometric icon"
+      }
+    ]
+  }
+}

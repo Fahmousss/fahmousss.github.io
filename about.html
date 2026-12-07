@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Adzka Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-about">
+  <header class="site-header">
+    <nav class="tab-nav-wrapper" aria-label="Primary navigation">
+      <ul class="tab-nav">
+        <li>
+          <a href="index.html" aria-label="Home">
+            <img src="images/emblem-a-tab.png" alt="Home" class="tab-nav__emblem" width="18" height="18">
+          </a>
+        </li>
+        <li><a href="about.html" class="is-active" aria-current="page">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html" class="tab-nav__skills">.skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="sub-nav-bar">
+      <ul class="sub-nav" aria-label="About sections">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#questions">Working Style</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="guide-layout">
+      <aside class="guide-sidebar" aria-label="About contents">
+        <div class="guide-sidebar__cap">About Contents</div>
+
+        <div class="guide-sidebar__highlights">
+          <p><a href="#overview"><strong>Profile Overview</strong></a></p>
+          <p><a href="#experience"><strong>Experience</strong></a> <span class="guide-muted" data-about-years>3+ Years</span></p>
+          <p><a href="projects.html"><strong>Selected Work</strong></a></p>
+        </div>
+
+        <div id="current-role" class="guide-sidebar__block">
+          <h2 class="guide-sidebar__plain">Currently Working At</h2>
+          <img
+            src="images/logo-eid.png"
+            alt="PT Electrindo Inti Dinamika logo"
+            class="guide-sidebar__logo"
+            width="86"
+            height="55"
+            data-current-logo
+          >
+          <p class="guide-sidebar__company" data-current-company>PT Electrindo Inti Dinamika</p>
+          <p data-current-role>Full-Stack Software Engineer</p>
+        </div>
+
+        <div class="guide-sidebar__block">
+          <h2><a href="#background">Background</a></h2>
+          <p data-sidebar-bg>Full-stack APIs, real-time systems, databases, and web UIs.</p>
+        </div>
+
+        <div class="guide-sidebar__block">
+          <h2><a href="#approach">Approach</a></h2>
+          <p data-sidebar-approach>Clean Architecture first, maintainable code throughout.</p>
+        </div>
+
+        <div class="guide-sidebar__block">
+          <h2 class="guide-sidebar__plain">Quick Clicks</h2>
+          <p class="guide-sidebar__sub">About Topics:</p>
+          <ul class="guide-sidebar__list">
+            <li><a href="#background">Background</a></li>
+            <li><a href="#approach">Structure-First Approach</a></li>
+            <li><a href="#experience">Selected Experience</a></li>
+            <li><a href="#questions">Working Style &amp; FAQ</a></li>
+            <li><a href="#collaboration">Collaboration &amp; Handoff</a></li>
+            <li><a href="#focus">Current Focus</a></li>
+          </ul>
+        </div>
+
+        <div class="guide-sidebar__block">
+          <h2 class="guide-sidebar__plain">Explore More</h2>
+          <ul class="guide-sidebar__list">
+            <li><a href="projects.html">Selected Projects</a></li>
+            <li><a href="skills.html">Skills &amp; Capabilities</a></li>
+          </ul>
+        </div>
+
+        <div class="guide-sidebar__block">
+          <h2 class="guide-sidebar__plain">Get in Touch</h2>
+          <ul class="guide-sidebar__list">
+            <li><a href="contact.html">Contact Directory</a></li>
+            <li><a href="mailto:hello@example.com" data-contact-email>Direct Email</a></li>
+          </ul>
+        </div>
+
+        <div class="guide-sidebar__block">
+          <p class="guide-sidebar__cv">
+            <a href="cv-adzka.pdf" download class="guide-sidebar__cv-link" aria-label="Download CV" data-cv-link>
+              <img
+                src="images/badge-cv.png"
+                alt="Download CV"
+                class="guide-sidebar__cv-badge"
+                width="168"
+                height="51"
+                data-cv-badge
+              >
+            </a>
+          </p>
+        </div>
+
+        <div class="guide-sidebar__bottom-cap" aria-hidden="true"></div>
+      </aside>
+
+      <div class="guide-main">
+        <header class="guide-header">
+          <h1 class="guide-title" data-about-title>About Adzka</h1>
+          <p class="guide-subtitle" data-about-subtitle>Full-stack software engineer focused on Clean Architecture, scalable backends, and reliable web applications.</p>
+          <nav class="guide-inline-nav" aria-label="About quick links">
+            <a href="#background">Background</a>
+            <span class="guide-sep">|</span>
+            <a href="#approach">Approach</a>
+            <span class="guide-sep">|</span>
+            <a href="#experience">Experience</a>
+            <span class="guide-sep">|</span>
+            <a href="#questions">Working Style</a>
+            <span class="guide-sep">|</span>
+            <a href="#collaboration">Collaboration</a>
+            <span class="guide-sep">|</span>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </header>
+
+        <div class="guide-tab-row" role="tablist" aria-label="Profile overview tabs" data-about-tabs>
+          <button
+            type="button"
+            id="tab-btn-overview"
+            class="guide-mini-tab is-active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="overview"
+          >Profile Overview</button>
+          <button
+            type="button"
+            id="tab-btn-work"
+            class="guide-mini-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-work"
+            tabindex="-1"
+          >Work &amp; Clients</button>
+          <button
+            type="button"
+            id="tab-btn-education"
+            class="guide-mini-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-education"
+            tabindex="-1"
+          >Education</button>
+        </div>
+
+        <section id="overview" class="guide-spotlight" role="tabpanel" aria-labelledby="tab-btn-overview">
+          <div class="guide-spotlight__left">
+            <p class="guide-spotlight__brand" data-about-brand>ADZKA</p>
+            <p class="guide-spotlight__tagline" data-about-tagline>FULL-STACK SOFTWARE ENGINEER</p>
+            <ul class="guide-spotlight__points" data-render="spotlight-points">
+              <li>Clean Architecture &amp; Backend Systems</li>
+              <li>Real-Time Telemetry &amp; Time-Series Data</li>
+              <li>Modern Web Interfaces &amp; Docker Delivery</li>
+            </ul>
+          </div>
+          <img
+            src="images/about-portrait.png"
+            alt="Portrait of Adzka with laptop in 2002 studio style"
+            class="thumb-img thumb-img--spotlight"
+            width="228"
+            height="260"
+            data-about-portrait
+          >
+        </section>
+
+        <section id="panel-work" class="guide-panel guide-panel--split" role="tabpanel" aria-labelledby="tab-btn-work" hidden>
+          <div class="guide-panel__body">
+            <h2 class="guide-panel__title">Current Role &amp; Client Experience</h2>
+            <p class="guide-panel__desc" data-work-summary>
+              Currently working as a <strong>Full-Stack Software Engineer</strong> at
+              <strong>PT Electrindo Inti Dinamika</strong>, building real-time industrial monitoring
+              dashboards, backend APIs, and reliable time-series data pipelines.
+            </p>
+            <ul class="guide-panel__list">
+              <li data-work-clients-text><strong>Enterprise &amp; Manufacturing Clients:</strong> Delivered project solutions for <strong>Astemo</strong>, <strong>AICC (PT Asian Isuzu Casting Center)</strong>, and <strong>ADVICS</strong>.</li>
+              <li data-work-stack><strong>Core Production Stack:</strong> .NET, C#, PHP/Laravel, React, MQTT, WebSocket, MySQL, PostgreSQL, TimescaleDB, and Docker.</li>
+            </ul>
+            <p class="guide-panel__link">
+              <a href="projects.html">View selected projects &amp; clients</a>
+            </p>
+          </div>
+
+          <div class="guide-panel__clients">
+            <ul class="client-logo-list client-logo-list--boxed" aria-label="Client company logos" data-render="clients-list">
+              <li class="client-logo-item">
+                <img
+                  src="images/logo-astemo.png"
+                  alt="Astemo — Mobility Beyond logo"
+                  class="client-logo-img"
+                  width="120"
+                  height="48"
+                >
+              </li>
+              <li class="client-logo-item">
+                <img
+                  src="images/logo-aicc.png"
+                  alt="AICC — PT Asian Isuzu Casting Center logo"
+                  class="client-logo-img"
+                  width="120"
+                  height="47"
+                >
+              </li>
+              <li class="client-logo-item">
+                <img
+                  src="images/logo-advics.png"
+                  alt="ADVICS logo"
+                  class="client-logo-img"
+                  width="126"
+                  height="33"
+                >
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="panel-education" class="guide-panel guide-panel--edu" role="tabpanel" aria-labelledby="tab-btn-education" hidden>
+          <div class="edu-info">
+            <img
+              src="images/image.png"
+              alt="Universitas Sriwijaya emblem"
+              class="edu-info__logo"
+              width="68"
+              height="68"
+              data-edu-emblem
+            >
+            <h2 class="edu-header__school" data-edu-school>Universitas Sriwijaya</h2>
+            <p class="edu-header__degree" data-edu-degree>Bachelor of Computer Science (S.Kom.)</p>
+            <p class="edu-info__year" data-edu-year>Class of 2026</p>
+          </div>
+
+          <figure class="edu-photo-card">
+            <img
+              src="images/edu-grad-main.jpg"
+              alt="Adzka Fahmi Aulia H., S.Kom. graduation ceremony with Cum Laude sash"
+              class="edu-photo-img"
+              width="180"
+              height="240"
+              data-lightbox="Graduation Ceremony — Universitas Sriwijaya"
+              data-edu-photo
+            >
+            <figcaption class="edu-photo-caption" data-edu-caption>Graduation &mdash; Universitas Sriwijaya</figcaption>
+          </figure>
+        </section>
+
+        <section class="guide-grid" aria-label="About details" data-render="about-cards">
+          <article id="background" class="guide-cell">
+            <div class="guide-cell__text">
+              <h2 class="guide-cell__title">Background</h2>
+              <p class="guide-cell__desc">
+                3+ years engineering full-stack web apps, APIs, and industrial systems.
+              </p>
+            </div>
+            <img
+              src="images/iso-about-background.png"
+              alt="Stacked archive books isometric illustration"
+              class="thumb-img thumb-img--cell"
+              width="82"
+              height="64"
+            >
+          </article>
+
+          <article id="approach" class="guide-cell">
+            <div class="guide-cell__text">
+              <h2 class="guide-cell__title">Approach</h2>
+              <p class="guide-cell__desc">
+                Clean Architecture, solid data modeling, and clear boundaries.
+              </p>
+            </div>
+            <img
+              src="images/iso-about-approach.png"
+              alt="Blueprint grid and ruler isometric illustration"
+              class="thumb-img thumb-img--cell"
+              width="82"
+              height="64"
+            >
+          </article>
+
+          <article id="experience" class="guide-cell">
+            <div class="guide-cell__text">
+              <h2 class="guide-cell__title">Experience</h2>
+              <p class="guide-cell__desc">
+                Enterprise dashboards, real-time monitoring, and production APIs.
+              </p>
+            </div>
+            <img
+              src="images/iso-about-experience.png"
+              alt="Cascading app windows isometric illustration"
+              class="thumb-img thumb-img--cell"
+              width="82"
+              height="64"
+            >
+          </article>
+
+          <article id="questions" class="guide-cell">
+            <div class="guide-cell__text">
+              <h2 class="guide-cell__title">Working Style</h2>
+              <p class="guide-cell__desc">
+                Structured milestones, testable code, and clean handoffs.
+              </p>
+            </div>
+            <img
+              src="images/iso-about-style.png"
+              alt="Milestone calendar isometric illustration"
+              class="thumb-img thumb-img--cell"
+              width="82"
+              height="64"
+            >
+          </article>
+
+          <article id="collaboration" class="guide-cell">
+            <div class="guide-cell__text">
+              <h2 class="guide-cell__title">Collaboration</h2>
+              <p class="guide-cell__desc">
+                Partnering with engineering teams, operations, and stakeholders.
+              </p>
+            </div>
+            <img
+              src="images/iso-about-collab.png"
+              alt="Connected workspace nodes isometric illustration"
+              class="thumb-img thumb-img--cell"
+              width="82"
+              height="64"
+            >
+          </article>
+
+          <article id="focus" class="guide-cell">
+            <div class="guide-cell__text">
+              <h2 class="guide-cell__title">Current Focus</h2>
+              <p class="guide-cell__desc">
+                .NET, C#, Laravel, React, MQTT, WebSocket, and TimescaleDB.
+              </p>
+            </div>
+            <img
+              src="images/iso-about-focus.png"
+              alt="Focus prism pedestal isometric illustration"
+              class="thumb-img thumb-img--cell"
+              width="82"
+              height="64"
+            >
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <hr>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <span class="footer-sep">|</span>
+      <a href="about.html">About</a>
+      <span class="footer-sep">|</span>
+      <a href="projects.html">Projects</a>
+      <span class="footer-sep">|</span>
+      <a href="skills.html">Skills</a>
+      <span class="footer-sep">|</span>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-note">
+      Reach out via <a href="mailto:hello@example.com" data-contact-email data-email-text>hello@example.com</a> or connect on
+      <a href="https://github.com/example" data-contact-github>GitHub</a> and
+      <a href="https://linkedin.com/in/example" data-contact-linkedin>LinkedIn</a>.
+    </p>
+    <p class="footer-copy">
+      Copyright <span class="js-year">2026</span> <span data-copyright-holder>Adzka</span>. All rights reserved.
+    </p>
+    <div class="footer-powered">
+      <a href="https://github.com/example" class="footer-powered__link" aria-label="Connect on GitHub" data-contact-github>
+        <img
+          src="images/badge-github.png"
+          alt="Connect on GitHub"
+          class="footer-powered__img"
+          width="93"
+          height="36"
+        >
+      </a>
+      <a href="https://linkedin.com/in/example" class="footer-powered__link" aria-label="Connect on LinkedIn" data-contact-linkedin>
+        <img
+          src="images/badge-linkedin.png"
+          alt="Connect on LinkedIn"
+          class="footer-powered__img"
+          width="100"
+          height="36"
+        >
+      </a>
+      <a href="mailto:hello@example.com" class="footer-powered__link" aria-label="Direct Email" data-contact-email>
+        <img
+          src="images/badge-email.png"
+          alt="Direct Email"
+          class="footer-powered__img"
+          width="80"
+          height="36"
+        >
+      </a>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
